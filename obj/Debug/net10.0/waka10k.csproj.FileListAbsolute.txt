@@ -1,0 +1,14 @@
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\bin\Debug\net10.0\waka10k.exe
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\bin\Debug\net10.0\waka10k.deps.json
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\bin\Debug\net10.0\waka10k.runtimeconfig.json
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\bin\Debug\net10.0\waka10k.dll
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\bin\Debug\net10.0\waka10k.pdb
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.AssemblyInfoInputs.cache
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.AssemblyInfo.cs
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.csproj.CoreCompileInputs.cache
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.dll
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\refint\waka10k.dll
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.pdb
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\waka10k.genruntimeconfig.cache
+C:\Users\vlone\OneDrive\Документы\GitHub\waka10k\obj\Debug\net10.0\ref\waka10k.dll
